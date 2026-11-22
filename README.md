@@ -13,6 +13,8 @@
 Unidad 1 · Lógica combinacional con diseño clásico
 **Contenidos: Semanas 1, 2, 3 y 4**
 
+Unidad 2 · **Semana 5**
+
 ---
 
 | | |
@@ -37,6 +39,12 @@ Unidad 1 · Lógica combinacional con diseño clásico
 | 2 | Álgebra de Boole y formas canónicas | [semana-02.md](semana-02.md) |
 | 3 | Mapas de Karnaugh, condiciones indiferentes y NAND/NOR ) | [semana-03.md](semana-03.md) |
 | 4 | Circuitos aritméticos: sumadores, resta, overflow y comparador | [semana-04.md](semana-04.md) |
+
+### Unidad 2
+
+| Semana | Tema | Archivo |
+|---|---|---|
+| 5 | Selección y codificación de datos | [semana-05.md](semana-05.md) |
 
 ## Mapa de la unidad
 
