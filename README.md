@@ -13,7 +13,7 @@
 Unidad 1 · Lógica combinacional con diseño clásico
 **Contenidos: Semanas 1, 2, 3 y 4**
 
-Unidad 2 · **Semana 5**
+Unidad 2 · **Semanas 5 y 7**
 
 ---
 
@@ -45,6 +45,7 @@ Unidad 2 · **Semana 5**
 | Semana | Tema | Archivo |
 |---|---|---|
 | 5 | Selección y codificación de datos | [semana-05.md](semana-05.md) |
+| 7 | Latches y señal de reloj | [semana-07.md](semana-07.md) |
 
 ## Mapa de la unidad
 
